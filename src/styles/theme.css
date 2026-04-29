@@ -1,0 +1,22 @@
+:root {
+  --background: 224 22% 98%;
+  --foreground: 224 27% 14%;
+  --card: 0 0% 100%;
+  --card-foreground: 224 27% 14%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 224 27% 14%;
+  --primary: 221 58% 24%;
+  --primary-foreground: 48 70% 88%;
+  --secondary: 220 25% 92%;
+  --secondary-foreground: 222 43% 24%;
+  --muted: 220 20% 92%;
+  --muted-foreground: 220 12% 44%;
+  --accent: 45 64% 61%;
+  --accent-foreground: 223 43% 16%;
+  --destructive: 0 66% 53%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 219 24% 86%;
+  --input: 219 24% 86%;
+  --ring: 224 42% 34%;
+  --radius: 0.85rem;
+}
